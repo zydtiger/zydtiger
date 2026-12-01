@@ -10,7 +10,7 @@ I work on **computational pathology** and **multimodal biomedical AI** for preci
 
 #### Research & Publications
 
-- **TiSAM: fusing spatial and histopathology foundation models for whole-slide image segmentation** — **Ding, Z.\***, Dequiedt, L.\*, Forjaz, M., et al. (2026). *bioRxiv* v1 preprint (*co-first authors*; under review at *Nature Communications*).
+- **TiSAM: fusing spatial and histopathology foundation models for whole-slide image segmentation** — **Ding, Z.\***, Dequiedt, L.\*, Forjaz, M., et al. (2026). *bioRxiv* v1 preprint (*co-first authors*).
   - Fuses frozen SAM3 spatial features and UNI2-h pathology embeddings via multiscale spatially gated fusion and a query-based decoder; achieves **93.3% macro-F1** on held-out human pancreas with 5 annotated training WSIs (vs. 86.1% DeepLabV3+), **89.18% overall / 80.41% macro-Dice** on hidden-label BEETLE, and **88.6% class-balanced accuracy** across 52-class MegaMouse; evaluated across 8 slide scanners and integrated into CODAvision.
   - [bioRxiv Preprint](https://www.biorxiv.org/content/10.64898/2026.10.16.759688v1) · [Code (Kiemen-Lab/tisam)](https://github.com/Kiemen-Lab/tisam) · [CODAvision](https://github.com/Kiemen-Lab/CODAvision)
 - **Narrative patent review of penile clamp, artificial urinary sphincter, and sling innovation in the management of male stress urinary incontinence** — Sadlowski, A. J., ..., **Ding, Z.**, & Cohen, A. J. (2024). *Translational Andrology and Urology*, 13(8), 1602–1617. · [PMC11399061](https://pmc.ncbi.nlm.nih.gov/articles/PMC11399061/)
